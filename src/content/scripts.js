@@ -59,7 +59,7 @@ function injectShuffleButton() {
 
     myBtn.onclick = (e) => {
         e.preventDefault();
-        window.open(`https://playlistshuffle.online/?ids=${listId}`, '_blank');
+        window.open(`https://playlistshuffle.net/?ids=${listId}`, '_blank');
     };
 
     container.prepend(myBtn);

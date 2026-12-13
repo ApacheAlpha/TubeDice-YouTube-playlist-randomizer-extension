@@ -8,7 +8,7 @@
   "author": {
     "name": "Ethan",
     "email": "provisional.anonymous@gmail.com",
-    "url": "https://playlistshuffle.online/"
+    "url": "https://playlistshuffle.net/"
   },
   "scripts": {
     "dev": "rm -rf src/dist && extension dev",

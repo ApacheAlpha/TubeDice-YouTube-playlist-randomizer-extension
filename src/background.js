@@ -1,5 +1,5 @@
 chrome.runtime.onInstalled.addListener((details) => {
     if (details.reason === 'install') {
-        chrome.tabs.create({ url: 'https://playlistshuffle.online/' });
+        chrome.tabs.create({ url: 'https://playlistshuffle.net/' });
     }
 });
