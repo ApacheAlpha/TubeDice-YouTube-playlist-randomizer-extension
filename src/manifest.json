@@ -16,7 +16,7 @@
       "128": "images/logo128x128.png"
     }
   },
-  "permissions": ["tabs"],
+  "permissions": [],
   "background": {
     "chromium:service_worker": "background.js",
     "firefox:scripts": ["background.js"]
