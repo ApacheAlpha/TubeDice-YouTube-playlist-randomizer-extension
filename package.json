@@ -13,7 +13,9 @@
   "scripts": {
     "dev": "rm -rf src/dist && extension dev",
     "start": "rm -rf src/dist && extension start",
-    "build": "rm -rf src/dist && extension build --browser=all"
+    "build": "rm -rf src/dist && extension build --browser=all",
+    "zip": "bash zip_dist.sh",
+    "build:zip": "npm run build && npm run zip"
   },
   "dependencies": {
     "webextension-polyfill": "^0.12.0"
